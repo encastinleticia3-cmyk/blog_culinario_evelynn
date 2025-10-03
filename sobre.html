@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre mí | Mi Blog Culinario</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🍴 Mi Blog Culinario</div>
+    <nav id="nav-menu">
+      <a href="index.html">Inicio</a>
+      <a href="recetas.html">Recetas</a>
+      <a href="categorias.html">Categorías</a>
+      <a href="sobre.html">Sobre mí</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <div class="hamburger" id="hamburger">☰</div>
+  </header>
+
+  <main>
+    <section class="sobre-mi">
+      <h2>Sobre mí</h2>
+      <p>HOLAAA mi nombre es eve, a mi en lo personal me gusta cocinar pero no comer de lo que yo hago por que luego me sale mal jaja :(, 
+        me gusta muchisimo la gastronomia de mexico por que es muy rica y pues aparte ya estamos acostumbrados a comer lo tradicional de nuestro pueblo
+        pero bueno, aqui les dejo algunas recetas que en lo personal a mi me gustan mucho, espero y te guste mi pagina :)
+      </p>
+      <p>Mi objetivo es que disfrutes cada receta y que la cocina se convierta en una experiencia divertida y deliciosa.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Mi Blog Culinario EVELYN F.C</p>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('nav-menu');
+    hamburger.addEventListener('click', () => {
+      navMenu.classList.toggle('show');
+    });
+  </script>
+</body>
+</html>
